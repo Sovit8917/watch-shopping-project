@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopping Cart & Checkout - SoviWatch Premium</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Complete your SoviWatch purchase with secure checkout, multiple payment options, and premium packaging for your mechanical timepiece." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fsoviwatch4454back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.6"></script>
+</head>
+<body class="bg-background">
+    <!-- Navigation Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex-shrink-0">
+                    <a href="homepage.html" class="flex items-center">
+                        <svg class="h-8 w-8 text-accent mr-2" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                            <path d="M12 1v6m0 10v6m11-7h-6m-10 0H1" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="font-playfair text-xl font-bold text-primary">SoviWatch</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary mechanical-transition px-3 py-2">Home</a>
+                        <a href="collection_overview.html" class="text-text-secondary hover:text-primary mechanical-transition px-3 py-2">Collections</a>
+                        <a href="product_detail.html" class="text-text-secondary hover:text-primary mechanical-transition px-3 py-2">Watches</a>
+                        <a href="care_service.html" class="text-text-secondary hover:text-primary mechanical-transition px-3 py-2">Care & Service</a>
+                    </div>
+                </div>
+
+                <!-- Right Side Actions -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-text-secondary hover:text-primary mechanical-transition">
+                        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+                        </svg>
+                    </button>
+                    <button class="text-text-secondary hover:text-primary mechanical-transition">
+                        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </button>
+                    <a href="shopping_cart_checkout.html" class="text-primary font-medium border-b-2 border-accent mechanical-transition relative px-3 py-2">
+                        <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4m0 0L7 13m0 0l-2.5 5M7 13l2.5 5m6-5v6a2 2 0 11-4 0v-6m4 0V9a2 2 0 10-4 0v4.01"/>
+                        </svg>
+                        <span class="absolute -top-2 -right-2 bg-accent text-white text-xs rounded-full h-5 w-5 flex items-center justify-center">2</span>
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-text-secondary hover:text-primary">
+                        <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="bg-surface py-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <nav class="flex" aria-label="Breadcrumb">
+                <ol class="flex items-center space-x-4">
+                    <li>
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary mechanical-transition">Home</a>
+                    </li>
+                    <li>
+                        <svg class="h-4 w-4 text-text-secondary" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/>
+                        </svg>
+                    </li>
+                    <li>
+                        <span class="text-primary font-medium">Shopping Cart</span>
+                    </li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Cart Items Section -->
+            <div class="lg:col-span-2">
+                <div class="bg-white rounded-2xl shadow-product p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h1 class="font-playfair text-2xl md:text-3xl font-bold text-primary">Your Cart</h1>
+                        <span class="text-text-secondary">2 items</span>
+                    </div>
+
+                    <!-- Cart Item 1 -->
+                    <div class="border-b border-gray-200 pb-6 mb-6">
+                        <div class="flex flex-col md:flex-row gap-4">
+                            <div class="flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Titan Edge Skeleton Watch" class="w-24 h-24 md:w-32 md:h-32 object-cover rounded-lg" onerror="this.src='https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg?auto=compress&cs=tinysrgb&w=300'; this.onerror=null;" />
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
+                                    <div class="mb-4 md:mb-0">
+                                        <h3 class="font-playfair text-lg font-semibold text-primary mb-1">Titan Edge Skeleton</h3>
+                                        <p class="text-text-secondary text-sm mb-2">Automatic Movement • 42mm Case • Stainless Steel</p>
+                                        <div class="flex items-center space-x-4 text-sm">
+                                            <span class="text-success">✓ In Stock</span>
+                                            <span class="text-text-secondary">SKU: TE-001-SS</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end">
+                                        <span class="font-inter text-xl font-bold text-primary mb-2">₹1,25,000</span>
+                                        <div class="flex items-center space-x-3">
+                                            <div class="flex items-center border border-gray-300 rounded-lg">
+                                                <button class="px-3 py-1 text-text-secondary hover:text-primary mechanical-transition">-</button>
+                                                <span class="px-3 py-1 border-l border-r border-gray-300">1</span>
+                                                <button class="px-3 py-1 text-text-secondary hover:text-primary mechanical-transition">+</button>
+                                            </div>
+                                            <button class="text-error hover:text-red-700 mechanical-transition">
+                                                <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Cart Item 2 -->
+                    <div class="pb-6">
+                        <div class="flex flex-col md:flex-row gap-4">
+                            <div class="flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?q=80&w=300&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Nebula Series Classic Watch" class="w-24 h-24 md:w-32 md:h-32 object-cover rounded-lg" onerror="this.src='https://images.pixabay.com/photo/2017/08/11/14/19/watch-2631021_1280.jpg'; this.onerror=null;" />
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-col md:flex-row md:items-start md:justify-between">
+                                    <div class="mb-4 md:mb-0">
+                                        <h3 class="font-playfair text-lg font-semibold text-primary mb-1">Nebula Series Classic</h3>
+                                        <p class="text-text-secondary text-sm mb-2">Manual Wind • 40mm Case • Rose Gold</p>
+                                        <div class="flex items-center space-x-4 text-sm">
+                                            <span class="text-success">✓ In Stock</span>
+                                            <span class="text-text-secondary">SKU: NS-002-RG</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex flex-col items-end">
+                                        <span class="font-inter text-xl font-bold text-primary mb-2">₹95,000</span>
+                                        <div class="flex items-center space-x-3">
+                                            <div class="flex items-center border border-gray-300 rounded-lg">
+                                                <button class="px-3 py-1 text-text-secondary hover:text-primary mechanical-transition">-</button>
+                                                <span class="px-3 py-1 border-l border-r border-gray-300">1</span>
+                                                <button class="px-3 py-1 text-text-secondary hover:text-primary mechanical-transition">+</button>
+                                            </div>
+                                            <button class="text-error hover:text-red-700 mechanical-transition">
+                                                <svg class="h-5 w-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Continue Shopping -->
+                    <div class="pt-6 border-t border-gray-200">
+                        <a href="collection_overview.html" class="inline-flex items-center text-accent hover:text-copper-600 mechanical-transition">
+                            <svg class="h-4 w-4 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                            </svg>
+                            Continue Shopping
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Shipping Information -->
+                <div class="bg-white rounded-2xl shadow-product p-6 mt-6">
+                    <h2 class="font-playfair text-xl font-semibold text-primary mb-4">Delivery Information</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="border border-gray-200 rounded-lg p-4 hover:border-accent mechanical-transition cursor-pointer">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="font-medium text-primary">Standard Delivery</h3>
+                                <span class="text-success font-medium">Free</span>
+                            </div>
+                            <p class="text-text-secondary text-sm mb-2">5-7 business days</p>
+                            <p class="text-text-secondary text-xs">Secure packaging with tracking</p>
+                        </div>
+                        <div class="border border-accent rounded-lg p-4 bg-accent bg-opacity-5">
+                            <div class="flex items-center justify-between mb-2">
+                                <h3 class="font-medium text-primary">Premium Express</h3>
+                                <span class="text-accent font-medium">₹500</span>
+                            </div>
+                            <p class="text-text-secondary text-sm mb-2">2-3 business days</p>
+                            <p class="text-text-secondary text-xs">White-glove delivery with signature</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order Summary & Checkout -->
+            <div class="lg:col-span-1">
+                <div class="bg-white rounded-2xl shadow-product p-6 sticky top-24">
+                    <h2 class="font-playfair text-xl font-semibold text-primary mb-6">Order Summary</h2>
+                    
+                    <!-- Order Details -->
+                    <div class="space-y-3 mb-6">
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Subtotal (2 items)</span>
+                            <span class="text-primary font-medium">₹2,20,000</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">Shipping</span>
+                            <span class="text-success font-medium">Free</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="text-text-secondary">GST (18%)</span>
+                            <span class="text-primary font-medium">₹39,600</span>
+                        </div>
+                        <div class="border-t border-gray-200 pt-3">
+                            <div class="flex justify-between">
+                                <span class="font-playfair text-lg font-semibold text-primary">Total</span>
+                                <span class="font-playfair text-lg font-bold text-primary">₹2,59,600</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Promo Code -->
+                    <div class="mb-6">
+                        <div class="flex">
+                            <input type="text" placeholder="Enter promo code" class="flex-1 px-4 py-2 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                            <button class="px-4 py-2 bg-accent text-white rounded-r-lg hover:bg-copper-600 mechanical-transition">
+                                Apply
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Gift Options -->
+                    <div class="mb-6 p-4 bg-surface rounded-lg">
+                        <div class="flex items-center mb-3">
+                            <input type="checkbox" id="gift-wrap" class="mr-3 text-accent focus:ring-accent" />
+                            <label for="gift-wrap" class="font-medium text-primary">Premium Gift Wrapping</label>
+                            <span class="ml-auto text-accent font-medium">₹1,500</span>
+                        </div>
+                        <p class="text-text-secondary text-sm">Elegant presentation box with personalized message card</p>
+                    </div>
+
+                    <!-- Checkout Buttons -->
+                    <div class="space-y-3">
+                        <button class="w-full btn-primary text-lg py-4">
+                            Proceed to Checkout
+                        </button>
+                        <button class="w-full border border-accent text-accent hover:bg-accent hover:text-white mechanical-transition font-medium py-3 rounded-lg">
+                            Guest Checkout
+                        </button>
+                    </div>
+
+                    <!-- Security Badges -->
+                    <div class="mt-6 pt-6 border-t border-gray-200">
+                        <div class="flex items-center justify-center space-x-4 text-xs text-text-secondary">
+                            <div class="flex items-center">
+                                <svg class="h-4 w-4 mr-1 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/>
+                                </svg>
+                                SSL Secured
+                            </div>
+                            <div class="flex items-center">
+                                <svg class="h-4 w-4 mr-1 text-success" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                PCI Compliant
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Payment Methods -->
+                <div class="bg-white rounded-2xl shadow-product p-6 mt-6">
+                    <h3 class="font-playfair text-lg font-semibold text-primary mb-4">Accepted Payment Methods</h3>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="flex items-center justify-center p-3 border border-gray-200 rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=100&auto=format&fit=crop" alt="UPI Payment" class="h-6 object-contain" onerror="this.src='https://images.pexels.com/photos/259027/pexels-photo-259027.jpeg?auto=compress&cs=tinysrgb&w=100'; this.onerror=null;" />
+                        </div>
+                        <div class="flex items-center justify-center p-3 border border-gray-200 rounded-lg">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?q=80&w=100&auto=format&fit=crop" alt="Credit Cards" class="h-6 object-contain" onerror="this.src='https://images.pixabay.com/photo/2016/12/09/11/33/smartphone-1894723_1280.jpg'; this.onerror=null;" />
+                        </div>
+                        <div class="flex items-center justify-center p-3 border border-gray-200 rounded-lg">
+                            <span class="text-sm font-medium text-primary">Net Banking</span>
+                        </div>
+                        <div class="flex items-center justify-center p-3 border border-gray-200 rounded-lg">
+                            <span class="text-sm font-medium text-primary">EMI Options</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Purchase Protection -->
+                <div class="bg-surface rounded-2xl p-6 mt-6">
+                    <h3 class="font-playfair text-lg font-semibold text-primary mb-4">Purchase Protection</h3>
+                    <div class="space-y-3">
+                        <div class="flex items-start">
+                            <svg class="h-5 w-5 text-success mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-primary">2-Year International Warranty</h4>
+                                <p class="text-text-secondary text-sm">Comprehensive coverage for movement and craftsmanship</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="h-5 w-5 text-success mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-primary">30-Day Return Policy</h4>
+                                <p class="text-text-secondary text-sm">Full refund if not completely satisfied</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <svg class="h-5 w-5 text-success mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <div>
+                                <h4 class="font-medium text-primary">Authentication Guarantee</h4>
+                                <p class="text-text-secondary text-sm">Certificate of authenticity with every purchase</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Checkout Modal (Hidden by default) -->
+    <div id="checkout-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center min-h-screen p-4">
+            <div class="bg-white rounded-2xl max-w-2xl w-full max-h-screen overflow-y-auto">
+                <div class="p-6">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-playfair text-2xl font-bold text-primary">Secure Checkout</h2>
+                        <button id="close-modal" class="text-text-secondary hover:text-primary">
+                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Checkout Steps -->
+                    <div class="flex items-center justify-between mb-8">
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-accent text-white rounded-full flex items-center justify-center text-sm font-medium">1</div>
+                            <span class="ml-2 text-sm font-medium text-primary">Shipping</span>
+                        </div>
+                        <div class="flex-1 h-px bg-gray-300 mx-4"></div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-gray-300 text-gray-600 rounded-full flex items-center justify-center text-sm font-medium">2</div>
+                            <span class="ml-2 text-sm text-text-secondary">Payment</span>
+                        </div>
+                        <div class="flex-1 h-px bg-gray-300 mx-4"></div>
+                        <div class="flex items-center">
+                            <div class="w-8 h-8 bg-gray-300 text-gray-600 rounded-full flex items-center justify-center text-sm font-medium">3</div>
+                            <span class="ml-2 text-sm text-text-secondary">Confirmation</span>
+                        </div>
+                    </div>
+
+                    <!-- Shipping Form -->
+                    <form class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-primary mb-2">First Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-primary mb-2">Last Name</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Address</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                        </div>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div>
+                                <label class="block text-sm font-medium text-primary mb-2">City</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-primary mb-2">State</label>
+                                <select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent">
+                                    <option>Select State</option>
+                                    <option>Maharashtra</option>
+                                    <option>Delhi</option>
+                                    <option>Karnataka</option>
+                                    <option>Tamil Nadu</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-primary mb-2">PIN Code</label>
+                                <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-accent focus:border-transparent" />
+                            </div>
+                        </div>
+                        <div class="flex justify-between pt-6">
+                            <button type="button" id="close-modal-btn" class="px-6 py-3 border border-gray-300 text-text-secondary rounded-lg hover:bg-gray-50 mechanical-transition">
+                                Cancel
+                            </button>
+                            <button type="submit" class="btn-primary">
+                                Continue to Payment
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-secondary text-white py-12 mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand Column -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-8 w-8 text-accent mr-2" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none"/>
+                            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                            <path d="M12 1v6m0 10v6m11-7h-6m-10 0H1" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="font-playfair text-xl font-bold">SoviWatch</span>
+                    </div>
+                    <p class="text-gray-300 mb-4 max-w-md">
+                        Where mechanical artistry meets modern style. Crafting exceptional skeleton timepieces for discerning collectors who appreciate horological excellence.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">
+                            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">
+                            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">
+                            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.347-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017-.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">
+                            <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="font-playfair text-lg font-semibold mb-4">Quick Links</h3>
+                    <ul class="space-y-2">
+                        <li><a href="collection_overview.html" class="text-gray-300 hover:text-accent mechanical-transition">Collections</a></li>
+                        <li><a href="product_detail.html" class="text-gray-300 hover:text-accent mechanical-transition">New Arrivals</a></li>
+                        <li><a href="care_service.html" class="text-gray-300 hover:text-accent mechanical-transition">Watch Care</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">Size Guide</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Service -->
+                <div>
+                    <h3 class="font-playfair text-lg font-semibold mb-4">Customer Service</h3>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">Shipping Info</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">Returns</a></li>
+                        <li><a href="javascript:void(0)" class="text-gray-300 hover:text-accent mechanical-transition">Warranty</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-600 mt-8 pt-8 text-center">
+                <p class="text-gray-300">
+                    © 2025 SoviWatch Premium. All Rights Reserved. | 
+                    <a href="javascript:void(0)" class="hover:text-accent mechanical-transition">Privacy Policy</a> | 
+                    <a href="javascript:void(0)" class="hover:text-accent mechanical-transition">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Modal functionality
+        const checkoutButtons = document.querySelectorAll('.btn-primary');
+        const checkoutModal = document.getElementById('checkout-modal');
+        const closeModalBtn = document.getElementById('close-modal');
+        const closeModalBtn2 = document.getElementById('close-modal-btn');
+
+        checkoutButtons.forEach(button => {
+            if (button.textContent.includes('Proceed to Checkout')) {
+                button.addEventListener('click', () => {
+                    checkoutModal.classList.remove('hidden');
+                });
+            }
+        });
+
+        [closeModalBtn, closeModalBtn2].forEach(btn => {
+            if (btn) {
+                btn.addEventListener('click', () => {
+                    checkoutModal.classList.add('hidden');
+                });
+            }
+        });
+
+        // Close modal when clicking outside
+        checkoutModal.addEventListener('click', (e) => {
+            if (e.target === checkoutModal) {
+                checkoutModal.classList.add('hidden');
+            }
+        });
+
+        // Quantity adjustment functionality
+        document.querySelectorAll('.flex.items-center.border').forEach(quantityControl => {
+            const minusBtn = quantityControl.querySelector('button:first-child');
+            const plusBtn = quantityControl.querySelector('button:last-child');
+            const quantitySpan = quantityControl.querySelector('span');
+
+            minusBtn.addEventListener('click', () => {
+                let quantity = parseInt(quantitySpan.textContent);
+                if (quantity > 1) {
+                    quantitySpan.textContent = quantity - 1;
+                    updateCartTotal();
+                }
+            });
+
+            plusBtn.addEventListener('click', () => {
+                let quantity = parseInt(quantitySpan.textContent);
+                quantitySpan.textContent = quantity + 1;
+                updateCartTotal();
+            });
+        });
+
+        // Update cart total (simplified)
+        function updateCartTotal() {
+            // This would typically recalculate based on quantities
+            console.log('Cart total updated');
+        }
+
+        // Gift wrap checkbox functionality
+        const giftWrapCheckbox = document.getElementById('gift-wrap');
+        if (giftWrapCheckbox) {
+            giftWrapCheckbox.addEventListener('change', () => {
+                // Update total with gift wrap cost
+                console.log('Gift wrap toggled');
+            });
+        }
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
